@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-31 04:10:32 IST",
+  "generated_at": "2026-12-31 08:57:33 IST",
   "granularity": "hourly",
   "songs": {
     "firestorm": {
-      "current": 22023908,
-      "previous_hour": 22023908,
+      "current": 22026224,
+      "previous_hour": 22026224,
       "hour_increase": 0,
       "previous_24h": 22008881,
-      "day_increase": 15027,
-      "entries": 7906
+      "day_increase": 17343,
+      "entries": 7907
     },
     "hungry_cheetah": {
-      "current": 16114511,
-      "previous_hour": 16114511,
+      "current": 16115103,
+      "previous_hour": 16115103,
       "hour_increase": 0,
       "previous_24h": 16111007,
-      "day_increase": 3504,
-      "entries": 7903
+      "day_increase": 4096,
+      "entries": 7904
     }
   }
 }
